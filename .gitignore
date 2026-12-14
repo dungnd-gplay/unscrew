@@ -1,0 +1,21 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.user
+.vs/
+.idea/
+.vscode/
+*.apk
+*.aab
+
+# Bo cong cu Subagent (khong commit) va ket qua review sinh ra
+/[Ss]ubagent/
+/.qc/
+/[Bb]ackup/

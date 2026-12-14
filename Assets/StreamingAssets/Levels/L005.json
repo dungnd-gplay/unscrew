@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 2,
+  "id": "L005",
+  "name": "Mini Bike",
+  "difficulty": 3,
+  "hard": false,
+  "model": {
+    "scale": 1.0,
+    "icon": "Icons/L005"
+  },
+  "camera": {
+    "yaw": 25.0,
+    "pitch": 12.0,
+    "distance": 17.5,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 1,
+    "broom": 1,
+    "hammer": 0,
+    "magnet": 0
+  },
+  "colors": [ "red", "blue", "green", "yellow", "purple" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "frame",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "slate",
+      "layer": 0,
+      "pos": [ 0.0, -0.15, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.7, 1.3, 0.2 ]
+    },
+    {
+      "id": "wheelR",
+      "mesh": "proc/ring",
+      "material": "plastic",
+      "color": "slate",
+      "layer": 0,
+      "pos": [ -1.25, -0.7, 0.0 ],
+      "rot": [ 90.0, 0.0, 0.0 ],
+      "size": [ 1.7, 0.2, 1.7 ]
+    },
+    {
+      "id": "barR1",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ -1.06, -0.7, -0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.08, 0.5, 0.16 ]
+    },
+    {
+      "id": "barR2",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "teal",
+      "layer": 1,
+      "pos": [ -1.06, -0.7, 0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.08, 0.5, 0.16 ]
+    },
+    {
+      "id": "wheelF",
+      "mesh": "proc/ring",
+      "material": "plastic",
+      "color": "slate",
+      "layer": 0,
+      "pos": [ 1.25, -0.7, 0.0 ],
+      "rot": [ 90.0, 0.0, 0.0 ],
+      "size": [ 1.7, 0.2, 1.7 ]
+    },
+    {
+      "id": "barF1",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ 1.06, -0.7, -0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.08, 0.5, 0.16 ]
+    },
+    {
+      "id": "barF2",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "teal",
+      "layer": 1,
+      "pos": [ 1.06, -0.7, 0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.08, 0.5, 0.16 ]
+    },
+    {
+      "id": "post",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 1,
+      "pos": [ -0.2, 0.4, -0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.3, 1.5, 0.16 ]
+    },
+    {
+      "id": "stem",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 1,
+      "pos": [ 0.2, 0.4, -0.18 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.3, 1.5, 0.16 ]
+    },
+    {
+      "id": "seat",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "walnut",
+      "layer": 2,
+      "pos": [ -0.45, 1.25, -0.1 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.95, 0.2, 0.7 ]
+    },
+    {
+      "id": "handle",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "walnut",
+      "layer": 2,
+      "pos": [ 0.3, 1.25, -0.1 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.34, 0.2, 1.8 ]
+    },
+    {
+      "id": "crank",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "sand",
+      "layer": 2,
+      "pos": [ 0.0, -0.7, -0.34 ],
+      "rot": [ -90.0, 0.0, 0.0 ],
+      "size": [ 0.8, 0.16, 0.8 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "barR1", "wheelR" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.93, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "barR1", "wheelR" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.93, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "barR1", "wheelR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.55, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "barR1", "wheelR" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.55, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "barR1", "frame" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "barR1", "frame" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "barR2", "wheelR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.93, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "barR2", "wheelR" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.93, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "barR2", "wheelR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.55, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "barR2", "wheelR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.55, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "barR2", "frame" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "barR2", "frame" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "barF1", "wheelF" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.93, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "barF1", "wheelF" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.93, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "barF1", "wheelF" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.55, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "barF1", "wheelF" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.55, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "barF1", "frame" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.2, -0.55, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "barF1", "frame" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.2, -0.85, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s19",
+      "parts": [ "barF2", "wheelF" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.93, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s20",
+      "parts": [ "barF2", "wheelF" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.93, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s21",
+      "parts": [ "barF2", "wheelF" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.55, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s22",
+      "parts": [ "barF2", "wheelF" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.55, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s23",
+      "parts": [ "barF2", "frame" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.2, -0.55, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s24",
+      "parts": [ "barF2", "frame" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.2, -0.85, 0.26 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s25",
+      "parts": [ "post", "frame" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.2, -0.2, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s26",
+      "parts": [ "post", "frame" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2, 0.1, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s27",
+      "parts": [ "post", "frame" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.2, 0.4, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s28",
+      "parts": [ "stem", "frame" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.2, -0.2, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s29",
+      "parts": [ "stem", "frame" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.2, 0.1, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s30",
+      "parts": [ "stem", "frame" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.2, 0.4, -0.26 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s31",
+      "parts": [ "seat", "post" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.77, 1.35, -0.3 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s32",
+      "parts": [ "seat", "post" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.13, 1.35, -0.3 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s33",
+      "parts": [ "seat", "post" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.77, 1.35, 0.1 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s34",
+      "parts": [ "seat", "post" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.13, 1.35, 0.1 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s35",
+      "parts": [ "seat", "post" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.45, 1.35, -0.1 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s36",
+      "parts": [ "handle", "stem" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3, 1.35, -0.8 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s37",
+      "parts": [ "handle", "stem" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3, 1.35, -0.45 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s38",
+      "parts": [ "handle", "stem" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.3, 1.35, -0.1 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s39",
+      "parts": [ "handle", "stem" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.3, 1.35, 0.25 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s40",
+      "parts": [ "handle", "stem" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3, 1.35, 0.6 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s41",
+      "parts": [ "crank", "frame" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, -0.45, -0.42 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s42",
+      "parts": [ "crank", "frame" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.2378, -0.6227, -0.42 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s43",
+      "parts": [ "crank", "frame" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.1469, -0.9023, -0.42 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s44",
+      "parts": [ "crank", "frame" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.1469, -0.9023, -0.42 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s45",
+      "parts": [ "crank", "frame" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.2378, -0.6227, -0.42 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s42", "s3", "s7", "s41", "s4", "s13", "s43", "s8", "s11", "s44", "s45", "s2", "s1", "s6", "s16", "s5", "s9", "s10", "s15", "s18", "s25", "s17", "s27", "s28", "s14", "s24", "s26", "s12", "s19", "s21", "s20", "s22", "s23", "s29", "s32", "s34", "s30", "s35", "s36", "s31", "s38", "s39", "s33", "s37", "s40" ]
+  }
+}

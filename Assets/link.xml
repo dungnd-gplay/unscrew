@@ -1,0 +1,5 @@
+<linker>
+  <!-- Newtonsoft reads these classes by reflection; without this IL2CPP strips their members. -->
+  <assembly fullname="Unscrew.Core" preserve="all" />
+  <assembly fullname="Unscrew.Game" preserve="all" />
+</linker>

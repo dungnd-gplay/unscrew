@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5e5e3e552f7bf4f93756c571741713, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  screwColors:
+  - name: red
+    color: {r: 0.9098039, g: 0.20392157, b: 0.23137255, a: 1}
+  - name: blue
+    color: {r: 0.14117648, g: 0.4392157, b: 0.9098039, a: 1}
+  - name: green
+    color: {r: 0.18431373, g: 0.68235296, b: 0.2901961, a: 1}
+  - name: yellow
+    color: {r: 1, g: 0.7882353, b: 0.12156863, a: 1}
+  - name: purple
+    color: {r: 0.5568628, g: 0.24705882, b: 0.81960785, a: 1}
+  - name: orange
+    color: {r: 1, g: 0.47843137, b: 0.101960786, a: 1}
+  - name: pink
+    color: {r: 1, g: 0.47058824, b: 0.72156864, a: 1}
+  - name: cyan
+    color: {r: 0.14509805, g: 0.78039217, b: 0.8509804, a: 1}
+  - name: white
+    color: {r: 0.92941177, g: 0.94509804, b: 0.9607843, a: 1}
+  - name: black
+    color: {r: 0.20392157, g: 0.22745098, b: 0.27450982, a: 1}
+  partColors:
+  - name: oak
+    color: {r: 0.7882353, g: 0.6039216, b: 0.4, a: 1}
+  - name: brown
+    color: {r: 0.56078434, g: 0.38431373, b: 0.25882354, a: 1}
+  - name: walnut
+    color: {r: 0.41960785, g: 0.2901961, b: 0.21960784, a: 1}
+  - name: cream
+    color: {r: 0.91764706, g: 0.8509804, b: 0.72156864, a: 1}
+  - name: steel
+    color: {r: 0.59607846, g: 0.64705884, b: 0.70980394, a: 1}
+  - name: slate
+    color: {r: 0.36078432, g: 0.41960785, b: 0.5019608, a: 1}
+  - name: navy
+    color: {r: 0.23137255, g: 0.3137255, b: 0.47058824, a: 1}
+  - name: teal
+    color: {r: 0.36862746, g: 0.6117647, b: 0.6039216, a: 1}
+  - name: olive
+    color: {r: 0.54901963, g: 0.6039216, b: 0.3882353, a: 1}
+  - name: brick
+    color: {r: 0.7058824, g: 0.4117647, b: 0.3529412, a: 1}
+  - name: sand
+    color: {r: 0.84705883, g: 0.7529412, b: 0.54901963, a: 1}
+  - name: lilac
+    color: {r: 0.6627451, g: 0.60784316, b: 0.76862746, a: 1}
+  - name: sky
+    color: {r: 0.6117647, g: 0.78039217, b: 0.9098039, a: 1}
+  - name: mint
+    color: {r: 0.6627451, g: 0.8392157, b: 0.7490196, a: 1}
+  - name: rose
+    color: {r: 0.8627451, g: 0.64705884, b: 0.627451, a: 1}
+  - name: glass
+    color: {r: 0.7490196, g: 0.9019608, b: 1, a: 1}
+  glassAlpha: 0.26
+  partPrefab: {fileID: 6540053671008783372, guid: 3d2f929af2e9d4f46900dc1170eadad9, type: 3}
+  screwPrefab: {fileID: 6478264991067500757, guid: 93aa3d2864807f44fa962c2b4c8500e8, type: 3}
+  tools:
+  - type: 0
+    name: Drill
+    description: 'Adds one hole to the tray
+
+      until the level ends.'
+    icon: {fileID: 21300000, guid: 7d751cd45935d3144beef6c73d5eff4e, type: 3}
+    price: 50
+  - type: 1
+    name: Broom
+    description: 'Moves every screw in the tray aside
+
+      and makes room.'
+    icon: {fileID: 21300000, guid: 63a0cbaf52a1b9246a803aaffadbf63e, type: 3}
+    price: 50
+  - type: 2
+    name: Hammer
+    description: 'Tap a spot: every loose screw
+
+      around it goes to the basket.'
+    icon: {fileID: 21300000, guid: 53000b8cbdbd6c346a0af22d45ba05dd, type: 3}
+    price: 50
+  - type: 3
+    name: Magnet
+    description: 'Pulls the missing screws
+
+      into the open boxes.'
+    icon: {fileID: 21300000, guid: 54f92546692197847b0135a8d3083d0e, type: 3}
+    price: 50
+  hammerRadius: 0.95
+  startCoins: 200
+  slotPrice: 60
+  demoCoinPack: 100
+  coinIcon: {fileID: 21300000, guid: c03656a275df31740bc645400ad19310, type: 3}
+  lockIcon: {fileID: 21300000, guid: 85ff0be7c2833394e8b51acaaaf9c959, type: 3}
+  plusIcon: {fileID: 21300000, guid: b3e31173e4dc2814b9b0e5c0b1302ef6, type: 3}
+  screwIcon: {fileID: 21300000, guid: 398526030e8f5ff4193e63a9468926ba, type: 3}
+  texts:
+    level: Level {0}
+    paused: Paused
+    resume: Resume
+    soundOn: 'Sound: on'
+    soundOff: 'Sound: off'
+    vibrationOn: 'Vibration: on'
+    vibrationOff: 'Vibration: off'
+    restart: Restart
+    home: Home
+    newTool: 'New: {0}'
+    gotIt: Got it
+    close: Close
+    hammerHelp: Tap a spot on the model
+    extraBox: Extra box
+    extraBoxHelp: 'Opens one more box slot
+
+      until the level ends.'
+    coins: Coins
+    coinsHelp: 'Demo shop: nothing is charged.'
+    getCoins: Get {0}
+    priced: '{0}  ({1})'
+    trayFull: Tray is full!
+    trayFullHelp: Make room to keep going.
+    giveUp: Give up
+    failed: Level failed
+    failedHelp: '{0}/{1} screws removed'
+    tryAgain: Try again

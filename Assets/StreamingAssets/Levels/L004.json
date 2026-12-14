@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 2,
+  "id": "L004",
+  "name": "Stool",
+  "difficulty": 2,
+  "hard": false,
+  "model": {
+    "anchorPrefab": "Anchors/L004_Anchor",
+    "scale": 1.0,
+    "icon": "Icons/L004"
+  },
+  "camera": {
+    "yaw": 30.0,
+    "pitch": 18.0,
+    "distance": 14.6,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 0,
+    "broom": 1,
+    "hammer": 0,
+    "magnet": 0
+  },
+  "colors": [ "red", "blue", "green", "yellow", "purple" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "apron0",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.0, 0.72, -0.62 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.1, 0.8, 0.14 ]
+    },
+    {
+      "id": "leg0",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ 0.0, -0.1, -0.79 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.44, 2.6, 0.2 ]
+    },
+    {
+      "id": "apron1",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ -0.619999945, 0.72, -3.695488E-08 ],
+      "rot": [ 0.0, 90.0, 0.0 ],
+      "size": [ 1.1, 0.8, 0.14 ]
+    },
+    {
+      "id": "leg1",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ -0.789999962, -0.1, -4.708767E-08 ],
+      "rot": [ 0.0, 90.0, 0.0 ],
+      "size": [ 0.44, 2.6, 0.2 ]
+    },
+    {
+      "id": "apron2",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 5.42021219E-08, 0.72, 0.62 ],
+      "rot": [ 0.0, 180.0, 0.0 ],
+      "size": [ 1.1, 0.8, 0.14 ]
+    },
+    {
+      "id": "leg2",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ 6.90639936E-08, -0.1, 0.79 ],
+      "rot": [ 0.0, 180.0, 0.0 ],
+      "size": [ 0.44, 2.6, 0.2 ]
+    },
+    {
+      "id": "apron3",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.619999945, 0.72, -3.695488E-08 ],
+      "rot": [ 0.0, 270.0, 0.0 ],
+      "size": [ 1.1, 0.8, 0.14 ]
+    },
+    {
+      "id": "leg3",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ 0.789999962, -0.1, -4.708767E-08 ],
+      "rot": [ 0.0, 270.0, 0.0 ],
+      "size": [ 0.44, 2.6, 0.2 ]
+    },
+    {
+      "id": "seat",
+      "mesh": "proc/cylinder",
+      "material": "plastic",
+      "color": "cream",
+      "layer": 2,
+      "pos": [ 0.0, 1.43, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.7, 0.26, 2.7 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "apron0" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.39, 0.72, -0.69 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "apron0" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.39, 0.72, -0.69 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "apron0" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.92, -0.69 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "apron0" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 0.52, -0.69 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "leg0" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.8, -0.89 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "leg0" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, -0.1, -0.89 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "leg0" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, -1.05, -0.89 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "apron1" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.69, 0.72, 0.39 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "apron1" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.69, 0.72, -0.39 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "apron1" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.69, 0.92, 0.0 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "apron1" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.69, 0.52, 0.0 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "leg1" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.89, 0.8, 0.0 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "leg1" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.89, -0.1, 0.0 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "leg1" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.89, -1.05, 0.0 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "apron2" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.39, 0.72, 0.69 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "apron2" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.39, 0.72, 0.69 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "apron2" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.92, 0.69 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "apron2" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.52, 0.69 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s19",
+      "parts": [ "leg2" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 0.8, 0.89 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s20",
+      "parts": [ "leg2" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, -0.1, 0.89 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s21",
+      "parts": [ "leg2" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, -1.05, 0.89 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s22",
+      "parts": [ "apron3" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.69, 0.72, -0.39 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s23",
+      "parts": [ "apron3" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.69, 0.72, 0.39 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s24",
+      "parts": [ "apron3" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.69, 0.92, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s25",
+      "parts": [ "apron3" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.69, 0.52, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s26",
+      "parts": [ "leg3" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.89, 0.8, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s27",
+      "parts": [ "leg3" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.89, -0.1, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s28",
+      "parts": [ "leg3" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.89, -1.05, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s29",
+      "parts": [ "seat" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 1.56, 1.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s30",
+      "parts": [ "seat" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.7071, 1.56, 0.7071 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s31",
+      "parts": [ "seat" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.0, 1.56, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s32",
+      "parts": [ "seat" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.7071, 1.56, -0.7071 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s33",
+      "parts": [ "seat" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 1.56, -1.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s34",
+      "parts": [ "seat" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.7071, 1.56, -0.7071 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s35",
+      "parts": [ "seat" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.0, 1.56, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s36",
+      "parts": [ "seat" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.7071, 1.56, 0.7071 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s7", "s19", "s2", "s20", "s21", "s13", "s26", "s27", "s28", "s9", "s25", "s29", "s5", "s6", "s14", "s12", "s1", "s3", "s10", "s31", "s35", "s8", "s11", "s24", "s4", "s15", "s22", "s16", "s18", "s23", "s17", "s30", "s32", "s33", "s34", "s36" ]
+  }
+}

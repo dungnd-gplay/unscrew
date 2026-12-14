@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 2,
+  "id": "L002",
+  "name": "Mailbox",
+  "difficulty": 1,
+  "hard": false,
+  "model": {
+    "anchorPrefab": "Anchors/L002_Anchor",
+    "scale": 1.0,
+    "icon": "Icons/L002"
+  },
+  "camera": {
+    "yaw": 30.0,
+    "pitch": 18.0,
+    "distance": 13.4,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 0,
+    "broom": 0,
+    "hammer": 0,
+    "magnet": 0
+  },
+  "colors": [ "red", "blue", "green" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "door",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ 0.0, 0.5, -0.78 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.75, 1.25, 0.14 ]
+    },
+    {
+      "id": "left",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ -0.98, 0.5, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.14, 1.25, 1.35 ]
+    },
+    {
+      "id": "right",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ 0.98, 0.5, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.14, 1.25, 1.35 ]
+    },
+    {
+      "id": "roof",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "slate",
+      "layer": 1,
+      "pos": [ 0.0, 1.24, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.3, 0.16, 1.8 ]
+    },
+    {
+      "id": "plate",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "cream",
+      "layer": 2,
+      "pos": [ 0.0, 0.5, -0.91 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.95, 0.36, 0.12 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "door" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.66, 0.92, -0.85 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "door" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.66, 0.92, -0.85 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "door" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.66, 0.08, -0.85 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "door" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.66, 0.08, -0.85 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "left" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.05, 0.9, -0.45 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "left" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.05, 0.9, 0.45 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "left" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.05, 0.1, -0.45 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "left" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.05, 0.1, 0.45 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "right" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.05, 0.9, -0.45 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "right" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.05, 0.9, 0.45 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "right" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.05, 0.1, -0.45 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "right" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.05, 0.1, 0.45 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "roof" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.85, 1.32, -0.6 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "roof" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.85, 1.32, -0.6 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "roof" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.85, 1.32, 0.6 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "roof" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.85, 1.32, 0.6 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "plate" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.28, 0.5, -0.97 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "plate" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.28, 0.5, -0.97 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s1", "s6", "s8", "s2", "s3", "s5", "s4", "s7", "s9", "s11", "s16", "s17", "s10", "s12", "s18", "s13", "s14", "s15" ]
+  }
+}

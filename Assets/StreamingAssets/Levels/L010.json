@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 2,
+  "id": "L010",
+  "name": "Steam Engine",
+  "difficulty": 5,
+  "hard": true,
+  "model": {
+    "scale": 1.0,
+    "icon": "Icons/L010"
+  },
+  "camera": {
+    "yaw": -32.0,
+    "pitch": 16.0,
+    "distance": 19.0,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 1,
+    "broom": 1,
+    "hammer": 1,
+    "magnet": 1
+  },
+  "colors": [ "red", "blue", "green", "yellow", "purple", "orange", "pink", "cyan", "white", "black" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "chassis",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "slate",
+      "layer": 0,
+      "pos": [ 0.0, -0.6, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 4.0, 0.3, 1.2 ]
+    },
+    {
+      "id": "boiler",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "teal",
+      "layer": 0,
+      "pos": [ 0.5, 0.2, 0.0 ],
+      "rot": [ 0.0, 0.0, -90.0 ],
+      "size": [ 1.2, 2.4, 1.2 ]
+    },
+    {
+      "id": "cab",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brick",
+      "layer": 0,
+      "pos": [ -1.3, 0.35, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.2, 1.5, 1.2 ]
+    },
+    {
+      "id": "roof",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "walnut",
+      "layer": 1,
+      "pos": [ -1.3, 1.2, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.7, 0.2, 1.7 ]
+    },
+    {
+      "id": "vent",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "sand",
+      "layer": 2,
+      "pos": [ -1.3, 1.37, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.6, 0.14, 1.6 ]
+    },
+    {
+      "id": "rear",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 1,
+      "pos": [ -1.98, 0.35, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.16, 1.35, 1.1 ]
+    },
+    {
+      "id": "smokebox",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "slate",
+      "layer": 1,
+      "pos": [ 1.825, 0.2, 0.0 ],
+      "rot": [ 0.0, 0.0, -90.0 ],
+      "size": [ 1.3, 0.25, 1.3 ]
+    },
+    {
+      "id": "light",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "cream",
+      "layer": 2,
+      "pos": [ 2.05, 0.2, 0.0 ],
+      "rot": [ 0.0, 0.0, -90.0 ],
+      "size": [ 1.22, 0.2, 1.22 ]
+    },
+    {
+      "id": "chimney",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "slate",
+      "layer": 1,
+      "pos": [ 1.2, 1.0, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.45, 0.6, 0.45 ]
+    },
+    {
+      "id": "cap",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "sand",
+      "layer": 2,
+      "pos": [ 1.2, 1.37, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.74, 0.14, 0.74 ]
+    },
+    {
+      "id": "dome",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "sand",
+      "layer": 1,
+      "pos": [ 0.2, 0.95, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.74, 0.4, 0.74 ]
+    },
+    {
+      "id": "bumper",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ 2.15, -0.6, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.3, 0.4, 1.6 ]
+    },
+    {
+      "id": "plow",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 2,
+      "pos": [ 2.38, -0.72, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.16, 0.64, 1.6 ]
+    },
+    {
+      "id": "belly",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 1,
+      "pos": [ 0.0, -0.83, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.8, 0.16, 0.9 ]
+    },
+    {
+      "id": "wallA",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ -1.3, 0.35, -0.68 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.15, 1.35, 0.16 ]
+    },
+    {
+      "id": "windowA",
+      "mesh": "proc/box",
+      "material": "glass",
+      "color": "glass",
+      "layer": 2,
+      "pos": [ -1.3, 0.55, -0.83 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.6, 0.52, 0.14 ]
+    },
+    {
+      "id": "boardA",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.6, -0.35, -0.75 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.4, 0.14, 0.4 ]
+    },
+    {
+      "id": "wheelA1",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ -1.3, -0.98, -0.7 ],
+      "rot": [ -90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "wheelA2",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ -0.0499999523, -0.98, -0.7 ],
+      "rot": [ -90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "wheelA3",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ 1.2, -0.98, -0.7 ],
+      "rot": [ -90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "rodA",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 2,
+      "pos": [ -0.05, -0.98, -0.86 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 3.2, 0.64, 0.14 ]
+    },
+    {
+      "id": "wallB",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brick",
+      "layer": 1,
+      "pos": [ -1.3, 0.35, 0.68 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.15, 1.35, 0.16 ]
+    },
+    {
+      "id": "windowB",
+      "mesh": "proc/box",
+      "material": "glass",
+      "color": "glass",
+      "layer": 2,
+      "pos": [ -1.3, 0.55, 0.83 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.6, 0.52, 0.14 ]
+    },
+    {
+      "id": "boardB",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.6, -0.35, 0.75 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.4, 0.14, 0.4 ]
+    },
+    {
+      "id": "wheelB1",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ -1.3, -0.98, 0.7 ],
+      "rot": [ 90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "wheelB2",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ -0.0499999523, -0.98, 0.7 ],
+      "rot": [ 90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "wheelB3",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "navy",
+      "layer": 1,
+      "pos": [ 1.2, -0.98, 0.7 ],
+      "rot": [ 90.0, 0.0, 0.0 ],
+      "size": [ 0.98, 0.18, 0.98 ]
+    },
+    {
+      "id": "rodB",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "steel",
+      "layer": 2,
+      "pos": [ -0.05, -0.98, 0.86 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 3.2, 0.64, 0.14 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "roof", "cab" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.92, 1.3, -0.62 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "roof", "cab" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.68, 1.3, -0.62 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "roof", "cab" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.92, 1.3, 0.62 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "roof", "cab" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.68, 1.3, 0.62 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "roof", "cab" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.5, 1.3, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "roof", "cab" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, 1.3, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "vent", "roof" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.55, 1.44, -0.25 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "vent", "roof" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.05, 1.44, -0.25 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "vent", "roof" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.55, 1.44, 0.25 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "vent", "roof" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.05, 1.44, 0.25 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "rear", "cab" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -2.06, 0.85, -0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "rear", "cab" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -2.06, 0.85, 0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "rear", "cab" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -2.06, 0.35, -0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "rear", "cab" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -2.06, 0.35, 0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "rear", "cab", "chassis" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -2.06, -0.15, -0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "rear", "cab", "chassis" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -2.06, -0.15, 0.36 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "smokebox", "boiler" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.95, -0.1323, 0.3323 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "smokebox", "boiler" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.95, 0.5323, 0.3323 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s19",
+      "parts": [ "smokebox", "boiler" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.95, 0.5323, -0.3323 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s20",
+      "parts": [ "smokebox", "boiler" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.95, -0.1323, -0.3323 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s21",
+      "parts": [ "smokebox", "boiler" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.95, 0.2, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s22",
+      "parts": [ "light", "smokebox" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.15, 0.2, 0.17 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s23",
+      "parts": [ "light", "smokebox" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.15, 0.3472, -0.085 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s24",
+      "parts": [ "light", "smokebox" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.15, 0.0528, -0.085 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s25",
+      "parts": [ "chimney", "boiler" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.2, 1.3, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s26",
+      "parts": [ "cap", "chimney" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.2, 1.44, 0.21 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s27",
+      "parts": [ "cap", "chimney" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.0181, 1.44, -0.105 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s28",
+      "parts": [ "cap", "chimney" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.3819, 1.44, -0.105 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s29",
+      "parts": [ "dome", "boiler" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3485, 1.15, 0.1485 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s30",
+      "parts": [ "dome", "boiler" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0515, 1.15, 0.1485 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s31",
+      "parts": [ "dome", "boiler" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0515, 1.15, -0.1485 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s32",
+      "parts": [ "dome", "boiler" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3485, 1.15, -0.1485 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s33",
+      "parts": [ "bumper", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.3, -0.6, -0.62 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s34",
+      "parts": [ "bumper", "chassis" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.3, -0.6, -0.22 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s35",
+      "parts": [ "bumper", "chassis" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 2.3, -0.6, 0.22 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s36",
+      "parts": [ "bumper", "chassis" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 2.3, -0.6, 0.62 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s37",
+      "parts": [ "plow", "bumper" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.46, -0.72, -0.29 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s38",
+      "parts": [ "plow", "bumper" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.46, -0.72, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s39",
+      "parts": [ "plow", "bumper" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 2.46, -0.72, 0.29 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s40",
+      "parts": [ "belly", "chassis" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, -0.91, -0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s41",
+      "parts": [ "belly", "chassis" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, -0.91, -0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s42",
+      "parts": [ "belly", "chassis" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, -0.91, -0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s43",
+      "parts": [ "belly", "chassis" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, -0.91, 0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s44",
+      "parts": [ "belly", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, -0.91, 0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s45",
+      "parts": [ "belly", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, -0.91, 0.25 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s46",
+      "parts": [ "wallA", "cab" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.72, 0.85, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s47",
+      "parts": [ "wallA", "cab" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.88, 0.85, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s48",
+      "parts": [ "wallA", "cab" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.72, -0.15, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s49",
+      "parts": [ "wallA", "cab" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.88, -0.15, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s50",
+      "parts": [ "wallA", "cab" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.44, 0.55, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s51",
+      "parts": [ "wallA", "cab" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.16, 0.55, -0.76 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s52",
+      "parts": [ "windowA", "wallA" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.45, 0.44, -0.9 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s53",
+      "parts": [ "windowA", "wallA" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.15, 0.44, -0.9 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s54",
+      "parts": [ "windowA", "wallA" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.3, 0.67, -0.9 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s55",
+      "parts": [ "boardA", "chassis" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.35, -0.28, -0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s56",
+      "parts": [ "boardA", "chassis" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.28, -0.28, -0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s57",
+      "parts": [ "boardA", "chassis" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.92, -0.28, -0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s58",
+      "parts": [ "boardA", "chassis" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.55, -0.28, -0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s59",
+      "parts": [ "boiler", "chassis" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.2, 0.2, -0.6 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s60",
+      "parts": [ "boiler", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, 0.2, -0.6 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s61",
+      "parts": [ "wheelA1", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.3, -0.81, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s62",
+      "parts": [ "wheelA1", "chassis" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.4472, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s63",
+      "parts": [ "wheelA1", "chassis" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1528, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s64",
+      "parts": [ "wheelA2", "chassis" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.05, -0.81, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s65",
+      "parts": [ "wheelA2", "chassis" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.1972, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s66",
+      "parts": [ "wheelA2", "chassis" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0972, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s67",
+      "parts": [ "wheelA3", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.2, -0.81, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s68",
+      "parts": [ "wheelA3", "chassis" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.0528, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s69",
+      "parts": [ "wheelA3", "chassis" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.3472, -1.065, -0.79 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s70",
+      "parts": [ "rodA", "wheelA1", "wheelA2", "wheelA3" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.7, -0.98, -0.93 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s71",
+      "parts": [ "rodA", "wheelA1", "wheelA2", "wheelA3" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.05, -0.98, -0.93 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s72",
+      "parts": [ "rodA", "wheelA1", "wheelA2", "wheelA3" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.6, -0.98, -0.93 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s73",
+      "parts": [ "wallB", "cab" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.72, 0.85, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s74",
+      "parts": [ "wallB", "cab" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.88, 0.85, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s75",
+      "parts": [ "wallB", "cab" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.72, -0.15, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s76",
+      "parts": [ "wallB", "cab" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.88, -0.15, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s77",
+      "parts": [ "wallB", "cab" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.44, 0.55, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s78",
+      "parts": [ "wallB", "cab" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.16, 0.55, 0.76 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s79",
+      "parts": [ "windowB", "wallB" ],
+      "color": "pink",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.45, 0.44, 0.9 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s80",
+      "parts": [ "windowB", "wallB" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.15, 0.44, 0.9 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s81",
+      "parts": [ "windowB", "wallB" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.3, 0.67, 0.9 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s82",
+      "parts": [ "boardB", "chassis" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.35, -0.28, 0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s83",
+      "parts": [ "boardB", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.28, -0.28, 0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s84",
+      "parts": [ "boardB", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.92, -0.28, 0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s85",
+      "parts": [ "boardB", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.55, -0.28, 0.75 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s86",
+      "parts": [ "boiler", "chassis" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.2, 0.2, 0.6 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s87",
+      "parts": [ "boiler", "chassis" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, 0.2, 0.6 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s88",
+      "parts": [ "wheelB1", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.3, -1.15, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s89",
+      "parts": [ "wheelB1", "chassis" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.4472, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s90",
+      "parts": [ "wheelB1", "chassis" ],
+      "color": "black",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1528, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s91",
+      "parts": [ "wheelB2", "chassis" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.05, -1.15, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s92",
+      "parts": [ "wheelB2", "chassis" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.1972, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s93",
+      "parts": [ "wheelB2", "chassis" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0972, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s94",
+      "parts": [ "wheelB3", "chassis" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.2, -1.15, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s95",
+      "parts": [ "wheelB3", "chassis" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.0528, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s96",
+      "parts": [ "wheelB3", "chassis" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.3472, -0.895, 0.79 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s97",
+      "parts": [ "rodB", "wheelB1", "wheelB2", "wheelB3" ],
+      "color": "cyan",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.7, -0.98, 0.93 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s98",
+      "parts": [ "rodB", "wheelB1", "wheelB2", "wheelB3" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.05, -0.98, 0.93 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s99",
+      "parts": [ "rodB", "wheelB1", "wheelB2", "wheelB3" ],
+      "color": "white",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.6, -0.98, 0.93 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 50
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s23", "s28", "s38", "s52", "s54", "s71", "s72", "s8", "s15", "s7", "s79", "s14", "s53", "s39", "s12", "s9", "s10", "s5", "s22", "s26", "s27", "s80", "s44", "s45", "s6", "s50", "s56", "s2", "s31", "s42", "s3", "s30", "s32", "s4", "s40", "s43", "s81", "s97", "s16", "s37", "s98", "s99", "s1", "s33", "s46", "s35", "s36", "s74", "s24", "s70", "s13", "s20", "s61", "s67", "s17", "s18", "s34", "s21", "s55", "s62", "s25", "s57", "s65", "s11", "s19", "s29", "s48", "s60", "s78", "s83", "s88", "s93", "s73", "s86", "s94", "s75", "s77", "s89", "s59", "s63", "s95", "s41", "s82", "s92", "s49", "s58", "s66", "s64", "s76", "s91", "s68", "s69", "s96", "s47", "s51", "s90", "s84", "s85", "s87" ]
+  }
+}

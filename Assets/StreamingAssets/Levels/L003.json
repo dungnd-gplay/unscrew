@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 2,
+  "id": "L003",
+  "name": "Bookshelf",
+  "difficulty": 2,
+  "hard": false,
+  "model": {
+    "anchorPrefab": "Anchors/L003_Anchor",
+    "scale": 1.0,
+    "icon": "Icons/L003"
+  },
+  "camera": {
+    "yaw": 22.0,
+    "pitch": 10.0,
+    "distance": 12.8,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 0,
+    "broom": 0,
+    "hammer": 0,
+    "magnet": 0
+  },
+  "colors": [ "red", "blue", "green", "yellow" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "board0",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.0, 1.15, 0.26 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.7, 1.05, 0.14 ]
+    },
+    {
+      "id": "board1",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "cream",
+      "layer": 1,
+      "pos": [ 0.0, 0.0, 0.26 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.7, 1.05, 0.14 ]
+    },
+    {
+      "id": "board2",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.0, -1.15, 0.26 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.7, 1.05, 0.14 ]
+    },
+    {
+      "id": "postL",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ -1.1, 0.0, 0.09 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.42, 3.5, 0.2 ]
+    },
+    {
+      "id": "postR",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 2,
+      "pos": [ 1.1, 0.0, 0.09 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.42, 3.5, 0.2 ]
+    },
+    {
+      "id": "books",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "teal",
+      "layer": 2,
+      "pos": [ 0.0, 1.15, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.95, 0.8, 0.38 ]
+    },
+    {
+      "id": "atlas",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "brick",
+      "layer": 2,
+      "pos": [ 0.0, 0.0, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.0, 0.8, 0.38 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "board0" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, 1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "board0" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "board0" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.22, 1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "board0" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.22, 1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "board1" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1, 0.0, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "board1" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, 0.0, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "board1" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.22, 0.0, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "board1" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.22, 0.0, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "board2" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, -1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "board2" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, -1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "board2" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.4, -1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "board2" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.4, -1.15, 0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "postL" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1, 1.45, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "postL" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1, 0.5, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "postL" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, -0.5, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "postL" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1, -1.45, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "postR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 1.45, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "postR" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 0.5, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s19",
+      "parts": [ "postR" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, -0.5, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s20",
+      "parts": [ "postR" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.1, -1.45, -0.01 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s21",
+      "parts": [ "books" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.28, 1.3, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s22",
+      "parts": [ "books" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.28, 1.3, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s23",
+      "parts": [ "books" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 0.95, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s24",
+      "parts": [ "atlas" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.3, 0.2, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s25",
+      "parts": [ "atlas" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.3, 0.2, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s26",
+      "parts": [ "atlas" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.3, -0.2, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s27",
+      "parts": [ "atlas" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.3, -0.2, -0.19 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s21", "s22", "s15", "s23", "s13", "s20", "s14", "s16", "s26", "s17", "s18", "s24", "s19", "s1", "s4", "s25", "s27", "s2", "s6", "s7", "s12", "s3", "s5", "s8", "s9", "s10", "s11" ]
+  }
+}

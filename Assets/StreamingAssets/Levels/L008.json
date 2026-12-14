@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 2,
+  "id": "L008",
+  "name": "Music Box",
+  "difficulty": 2,
+  "hard": false,
+  "model": {
+    "scale": 1.0,
+    "icon": "Icons/L008"
+  },
+  "camera": {
+    "yaw": 30.0,
+    "pitch": 24.0,
+    "distance": 14.0,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 1,
+    "broom": 1,
+    "hammer": 1,
+    "magnet": 1
+  },
+  "colors": [ "red", "blue", "green", "yellow", "purple", "orange" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "body",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "walnut",
+      "layer": 0,
+      "pos": [ 0.0, -0.4, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.2, 1.1, 1.6 ]
+    },
+    {
+      "id": "front",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "rose",
+      "layer": 1,
+      "pos": [ 0.0, -0.4, -0.88 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.1, 1.05, 0.16 ]
+    },
+    {
+      "id": "drawer",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "cream",
+      "layer": 2,
+      "pos": [ 0.0, -0.4, -1.04 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.1, 0.76, 0.16 ]
+    },
+    {
+      "id": "back",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "rose",
+      "layer": 1,
+      "pos": [ 0.0, -0.4, 0.88 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.1, 1.05, 0.16 ]
+    },
+    {
+      "id": "badge",
+      "mesh": "proc/box",
+      "material": "plastic",
+      "color": "cream",
+      "layer": 2,
+      "pos": [ 0.0, -0.4, 1.04 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.1, 0.76, 0.16 ]
+    },
+    {
+      "id": "left",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "lilac",
+      "layer": 1,
+      "pos": [ -1.18, -0.4, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.16, 1.05, 1.5 ]
+    },
+    {
+      "id": "right",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "lilac",
+      "layer": 1,
+      "pos": [ 1.18, -0.4, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.16, 1.05, 1.5 ]
+    },
+    {
+      "id": "crank",
+      "mesh": "proc/box",
+      "material": "metal",
+      "color": "sand",
+      "layer": 2,
+      "pos": [ 1.36, -0.4, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.2, 0.95, 0.34 ]
+    },
+    {
+      "id": "base",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "brown",
+      "layer": 1,
+      "pos": [ 0.0, -1.05, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.7, 0.2, 2.2 ]
+    },
+    {
+      "id": "lid",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "rose",
+      "layer": 1,
+      "pos": [ 0.0, 0.25, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.6, 0.2, 2.1 ]
+    },
+    {
+      "id": "stage",
+      "mesh": "proc/cylinder",
+      "material": "metal",
+      "color": "mint",
+      "layer": 2,
+      "pos": [ 0.0, 0.45, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 1.5, 0.2, 1.5 ]
+    },
+    {
+      "id": "dancer",
+      "mesh": "proc/cylinder",
+      "material": "plastic",
+      "color": "cream",
+      "layer": 3,
+      "pos": [ 0.0, 0.9, 0.0 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 0.42, 0.7, 0.42 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "front", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.85, -0.07, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "front", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.85, -0.07, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "front", "body" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.85, -0.73, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "front", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.85, -0.73, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "front", "body" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.22, -0.4, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "front", "body" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.22, -0.4, -0.96 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "drawer", "front" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.36, -0.2, -1.12 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "drawer", "front" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.36, -0.2, -1.12 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "drawer", "front" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.36, -0.6, -1.12 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s10",
+      "parts": [ "drawer", "front" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.36, -0.6, -1.12 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s11",
+      "parts": [ "back", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.85, -0.07, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s12",
+      "parts": [ "back", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.85, -0.07, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s13",
+      "parts": [ "back", "body" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.85, -0.73, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s14",
+      "parts": [ "back", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.85, -0.73, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s15",
+      "parts": [ "back", "body" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.22, -0.4, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s16",
+      "parts": [ "back", "body" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.22, -0.4, 0.96 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s17",
+      "parts": [ "badge", "back" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.36, -0.2, 1.12 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s18",
+      "parts": [ "badge", "back" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.36, -0.2, 1.12 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s19",
+      "parts": [ "badge", "back" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.36, -0.6, 1.12 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s20",
+      "parts": [ "badge", "back" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.36, -0.6, 1.12 ],
+      "dir": [ 0.0, 0.0, 1.0 ]
+    },
+    {
+      "id": "s21",
+      "parts": [ "left", "body" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.26, -0.1, -0.5 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s22",
+      "parts": [ "left", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.26, -0.1, 0.5 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s23",
+      "parts": [ "left", "body" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.26, -0.7, -0.5 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s24",
+      "parts": [ "left", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.26, -0.7, 0.5 ],
+      "dir": [ -1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s25",
+      "parts": [ "right", "body" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.26, -0.1, -0.5 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s26",
+      "parts": [ "right", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.26, -0.1, 0.5 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s27",
+      "parts": [ "right", "body" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.26, -0.23, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s28",
+      "parts": [ "right", "body" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.26, -0.57, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s29",
+      "parts": [ "crank", "right" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.46, -0.12, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s30",
+      "parts": [ "crank", "right" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.46, -0.68, 0.0 ],
+      "dir": [ 1.0, 0.0, 0.0 ]
+    },
+    {
+      "id": "s31",
+      "parts": [ "base", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.95, -1.15, -0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s32",
+      "parts": [ "base", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, -1.15, -0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s33",
+      "parts": [ "base", "body" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.95, -1.15, -0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s34",
+      "parts": [ "base", "body" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -0.95, -1.15, 0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s35",
+      "parts": [ "base", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, -1.15, 0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s36",
+      "parts": [ "base", "body" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.95, -1.15, 0.6 ],
+      "dir": [ 0.0, -1.0, 0.0 ]
+    },
+    {
+      "id": "s37",
+      "parts": [ "lid", "body" ],
+      "color": "orange",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.05, 0.35, -0.8 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s38",
+      "parts": [ "lid", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.05, 0.35, -0.8 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s39",
+      "parts": [ "lid", "body" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.05, 0.35, 0.8 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s40",
+      "parts": [ "lid", "body" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 1.05, 0.35, 0.8 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s41",
+      "parts": [ "lid", "body" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.3, 0.35, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s42",
+      "parts": [ "lid", "body" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.3, 0.35, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s43",
+      "parts": [ "stage", "lid" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.55, 0.52 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s44",
+      "parts": [ "stage", "lid" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.4945, 0.55, 0.1607 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s45",
+      "parts": [ "stage", "lid" ],
+      "color": "green",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -0.3056, 0.55, -0.4207 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s46",
+      "parts": [ "stage", "lid" ],
+      "color": "yellow",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.3056, 0.55, -0.4207 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s47",
+      "parts": [ "stage", "lid" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.4945, 0.55, 0.1607 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    },
+    {
+      "id": "s48",
+      "parts": [ "dancer", "stage" ],
+      "color": "purple",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 1.25, 0.0 ],
+      "dir": [ 0.0, 1.0, 0.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s17", "s47", "s2", "s19", "s1", "s4", "s18", "s30", "s9", "s7", "s10", "s43", "s11", "s12", "s26", "s20", "s29", "s21", "s45", "s3", "s25", "s46", "s13", "s15", "s8", "s44", "s48", "s14", "s22", "s24", "s31", "s35", "s40", "s28", "s39", "s41", "s5", "s33", "s36", "s6", "s16", "s23", "s27", "s34", "s37", "s32", "s38", "s42" ]
+  }
+}

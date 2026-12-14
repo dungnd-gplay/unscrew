@@ -1,0 +1,14 @@
+{
+    "name": "Unscrew.Game",
+    "rootNamespace": "Unscrew.Game",
+    "references": ["Unscrew.Core", "UnityEngine.UI"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["Newtonsoft.Json.dll"],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

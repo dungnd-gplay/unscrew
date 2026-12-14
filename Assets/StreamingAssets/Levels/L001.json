@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "id": "L001",
+  "name": "Wooden Sign",
+  "difficulty": 1,
+  "hard": false,
+  "model": {
+    "anchorPrefab": "Anchors/L001_Anchor",
+    "scale": 1.0,
+    "icon": "Icons/L001"
+  },
+  "camera": {
+    "yaw": 18.0,
+    "pitch": 8.0,
+    "distance": 11.3,
+    "zoom": [ 0.8, 2.0 ]
+  },
+  "rules": {
+    "boxCapacity": 3,
+    "boxSlots": 4,
+    "openBoxSlots": 2,
+    "bufferSlots": 5,
+    "bufferMax": 7
+  },
+  "boosters": {
+    "drill": 0,
+    "broom": 0,
+    "hammer": 0,
+    "magnet": 0
+  },
+  "colors": [ "red", "blue" ],
+  "boxQueueMode": "auto",
+  "parts": [
+    {
+      "id": "plank0",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.0, 1.2, -0.35 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.9, 0.52, 0.16 ]
+    },
+    {
+      "id": "plank1",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "cream",
+      "layer": 1,
+      "pos": [ 0.0, 0.6, -0.35 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.9, 0.52, 0.16 ]
+    },
+    {
+      "id": "plank2",
+      "mesh": "proc/box",
+      "material": "wood",
+      "color": "oak",
+      "layer": 1,
+      "pos": [ 0.0, 0.0, -0.35 ],
+      "rot": [ 0.0, 0.0, 0.0 ],
+      "size": [ 2.9, 0.52, 0.16 ]
+    }
+  ],
+  "screws": [
+    {
+      "id": "s1",
+      "parts": [ "plank0" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, 1.2, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s2",
+      "parts": [ "plank0" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 1.2, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s3",
+      "parts": [ "plank0" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 1.2, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s4",
+      "parts": [ "plank1" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ -1.1, 0.6, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s5",
+      "parts": [ "plank1" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 0.0, 0.6, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s6",
+      "parts": [ "plank1" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 0.6, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s7",
+      "parts": [ "plank2" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ -1.1, 0.0, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s8",
+      "parts": [ "plank2" ],
+      "color": "blue",
+      "head": "x",
+      "type": "normal",
+      "pos": [ 0.0, 0.0, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    },
+    {
+      "id": "s9",
+      "parts": [ "plank2" ],
+      "color": "red",
+      "head": "cross",
+      "type": "normal",
+      "pos": [ 1.1, 0.0, -0.43 ],
+      "dir": [ 0.0, 0.0, -1.0 ]
+    }
+  ],
+  "reward": {
+    "coins": 10
+  },
+  "meta": {
+    "author": "demo generator",
+    "notes": "Grey-box model",
+    "solution": [ "s1", "s3", "s5", "s2", "s4", "s8", "s6", "s7", "s9" ]
+  }
+}
